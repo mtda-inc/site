@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 93 27" width="93" height="27" role="img" aria-label="mtda">
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- pale slash behind, offset right -->
+    <path d="M7.2 24.5 L16.7 3.5" stroke="#EDE9FE" stroke-width="4.2" opacity="0.9"/>
+    <!-- purple slash in front -->
+    <path d="M4 24.5 L13.5 3.5" stroke="#A78BFA" stroke-width="4.4"/>
+    <!-- m -->
+    <path d="M20 24 V14.8 C20 11.9 22 10.3 24.7 10.3 C27.4 10.3 29.4 12.2 29.4 15 V24 M29.4 15 C29.4 12 31.4 10.3 34 10.3 C36.7 10.3 38.7 12.2 38.7 15 V24" stroke="#EDE9FE" stroke-width="2.05"/>
+    <!-- t -->
+    <path d="M48.5 5.5 V19.5 C48.5 22.6 50.4 24 53.5 24 M44.9 10.2 H53.1" stroke="#EDE9FE" stroke-width="2.05"/>
+    <!-- d -->
+    <circle cx="63" cy="17.4" r="6.4" stroke="#EDE9FE" stroke-width="2.05"/>
+    <path d="M69.4 4.5 V24" stroke="#EDE9FE" stroke-width="2.05"/>
+    <!-- a -->
+    <circle cx="82" cy="17.4" r="6.4" stroke="#EDE9FE" stroke-width="2.05"/>
+    <path d="M88.4 11 V24" stroke="#EDE9FE" stroke-width="2.05"/>
+  </g>
+</svg>
