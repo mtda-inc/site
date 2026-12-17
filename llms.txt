@@ -1,0 +1,16 @@
+# Matheus Davidson
+
+> Lead Software Engineer working remotely from Brazil. More than 20 years building software.
+
+## Professional profile
+
+- [Matheus Davidson](https://mtda.me/): Personal website and engineering background.
+- [Radiobase](https://mtda.me/#impact): Matheus automated builds and uploads with Fastlane for 220 radio stations, each with an iOS and an Android app.
+- [Koji at KultureCity](https://mtda.me/#work): An accessibility app that suggested spoken replies for nonspeaking people. The person chose what Koji read aloud.
+- [How Matheus works](https://mtda.me/#method): His approach to engineering and product decisions.
+- [Tools](https://mtda.me/#stack): Angular, TypeScript, Ionic, Node.js, PHP and other technologies.
+- [Contact](https://mtda.me/#contact): Hiring inquiries and professional profiles.
+
+## Game
+
+- [Night Shift](https://mtda.me/game/): A single-player browser beat ’em up by Matheus Davidson with keyboard and touch controls. Clear three districts and defeat Omega.
